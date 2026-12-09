@@ -2,7 +2,7 @@
 
 Calvy is an Arabic and English AI receptionist for small businesses. It handles customer questions, bookings and orders through web chat, WhatsApp and Instagram. Staff can follow the conversation in a shared inbox and take over when a request needs their judgment.
 
-![Calvy’s English booking conversation and Arabic bakery conversation](docs/conversations.png)
+
 
 *The Calvy chat interface with two scripted examples. The customer messages and replies are fictional.*
 
